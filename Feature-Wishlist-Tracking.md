@@ -1,4 +1,4 @@
-## Here's were we can keep track of GLTFUtility feature wish list! (ordered in order of priority from top to bottom)
+## Here, were we can keep track of GLTFUtility feature wish list! (ordered in order of priority from top to bottom)
 
 ### **Imported Blender assets facing Back instead of Front (180° rotation Y-axis needed on import).**
 
